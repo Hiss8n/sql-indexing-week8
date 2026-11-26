@@ -1,5 +1,5 @@
 -- ============================================================
--- QUESTION 1: CREATE A COMPLETE BACKUP OF THE sales DATABASE
+-- CREATE A COMPLETE BACKUP OF THE sales DATABASE
 -- ============================================================
 -- This command should be run in the system terminal, not in the MySQL client.
 -- -u root specifies the MySQL username.
@@ -18,8 +18,7 @@ mysqldump -u root -p sales > sales_backup.sql
 -- to restore the database to a recent state.
 
 
--- ============================================================
--- QUESTION 2: BACK UP ALL DATABASES ON THE MySQL SERVER
+ BACK UP ALL DATABASES ON THE MySQL SERVER
 -- ============================================================
 -- This command should be run in the system terminal, not in the MySQL client.
 -- -u root specifies the MySQL username.
@@ -37,8 +36,7 @@ mysqldump -u root -p --all-databases > all_databases_backup.sql
 -- also makes it easier to recreate the databases on the destination server.
 
 
--- ============================================================
--- QUESTION 3: CREATE A DATA-ONLY BACKUP OF THE sales DATABASE
+--CREATE A DATA-ONLY BACKUP OF THE sales DATABASE
 -- ============================================================
 -- This command should be run in the system terminal, not in the MySQL client.
 -- -u root specifies the MySQL username.
